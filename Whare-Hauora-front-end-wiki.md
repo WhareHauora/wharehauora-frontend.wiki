@@ -10,6 +10,7 @@
 * No form validation script is included. Please add your own as required. Your client-side validation should add class `error` to the parent `li` of any form field with an error.
 * No javascript as been added to close or dismiss alert cards. The close action (x icon) should simply hide the card for this page view or this user session. The dismiss action should hide the alert forever (use a cookie?).
 * I haven't included javascript to generate the historic temp/humidity graph on room detail page because this is too tied into your backend data source for me to try to generate effectively. I have included only a placeholder image in my template to demonstrate the responsive sizing. I recommend using something like **chart.js**. Please put your graph inside `.graph > .scroller` and do your best to match style of graph and tooltips to those I've designed. Graph should scale horizontally to fit container width.
+* I have not, and probably will not, provide code for the system emails as designed in UI design. These can all follow the same simple template.
 
 ### Illustrations
 
