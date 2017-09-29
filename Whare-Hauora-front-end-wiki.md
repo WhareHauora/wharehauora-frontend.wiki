@@ -1,5 +1,3 @@
-# Whare Hauora front-end wiki
-
 ### CSS
 
 * CSS is written in **Sass** (scss).
