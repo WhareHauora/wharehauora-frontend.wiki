@@ -1,0 +1,15 @@
+# Whare Hauora front-end wiki
+
+### Not included by Benek:
+
+* No form validation script is included. Please add your own as required. Your client-side validation should add class `error` to the parent `li` of any form field with an error.
+* No javascript as been added to close or dismiss alert cards. The close action (x icon) should simply hide the card for this page view or this user session. The dismiss action should hide the alert forever (use a cookie?).
+* I haven't included javascript to generate the historic temp/humidity graph on room detail page because this is too tied into your backend data source for me to try to generate effectively. I have included only a placeholder image in my template to demonstrate the responsive sizing. I recommend using something like chart.js. Please put your graph inside `.graph > .scroller` and do your best to match style of graph and tooltips to those I've designed. Graph should scale horizontally to fit container width.
+
+### Differences from Interaction Styleguides:
+
+For items in the pattern library or front-end templates that differ in design from my interaction styleguides, please give preferences to the front-end code version. I have made slight changes/improvements in the front-end code for items like:
+
+* sensor number pill
+* loading animation style
+* sensor error list on mobile
