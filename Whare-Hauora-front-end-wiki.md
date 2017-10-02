@@ -10,6 +10,7 @@
 * "Assign Sensor" modal can be demoed by clicking the first "assign to room" button in alert box on dashboard-alert.html.
 * Edit Whare, New Whare, Edit Room, and New Room modals can all be demoed from rooms.html. 
 * Add Whānau modal can be demoed on whanau.html.
+* "Edit room type" modal is demoed from "Living Space" edit icon on admin-room-types.html.
 
 ### Not included by Benek:
 
