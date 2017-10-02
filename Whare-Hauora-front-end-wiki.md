@@ -4,6 +4,7 @@
 * **Autoprefixer** is used for all CSS3 browser prefixes, set for compatibility 3 versions back.
 * CSS is pre-processed by **Prepros** app (_config file is included as prepros-6.config_).
 * CSS is output in expanded format with comments. Please compress CSS for production.
+* Admin page tables are not coded to be responsive to mobile. It's expected admins/janitors will be on larger screens.
 
 ### Modal Demos
 
