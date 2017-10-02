@@ -5,6 +5,12 @@
 * CSS is pre-processed by **Prepros** app (_config file is included as prepros-6.config_).
 * CSS is output in expanded format with comments. Please compress CSS for production.
 
+### Demos
+
+* "Assign Sensor" modal can be demoed by clicking the first "assign to room" button in alert box on dashboard-alert.html.
+* Edit Whare, New Whare, Edit Room, and New Room modals can all be demoed from rooms.html. 
+* Add Whānau modal can be demoed on whanau.html.
+
 ### Not included by Benek:
 
 * No form validation script is included. Please add your own as required. Your client-side validation should add class `error` to the parent `li` of any form field with an error.
