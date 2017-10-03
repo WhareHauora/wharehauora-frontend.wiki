@@ -13,6 +13,7 @@
 * Add Whānau modal can be demoed on whanau.html.
 * "Edit room type" modal is demoed from "Living Space" edit icon on admin-room-types.html.
 * "Edit user" modal demoed from first user edit icon on admin-users.html.
+* "Delete confirm" modal demoes from "Living Space" delete icon on admin-room-types.html AND from the "remove room type" link within the edit modal.
 
 ### Not included by Benek:
 
